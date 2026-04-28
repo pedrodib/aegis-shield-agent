@@ -1,0 +1,11 @@
+{
+  "name": "lodash",
+  "description": "Lodash modular utilities.",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lodash/lodash.git"
+  },
+  "dist-tags": {
+    "latest": "4.17.21"
+  }
+}

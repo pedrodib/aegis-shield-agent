@@ -1,0 +1,8 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "# Changelog\n\nAll notable changes to this project will be documented in this file.\n\n## [4.17.21] - 2021-02-19\n\n### Fixed\n- Fix prototype pollution via `zipObjectDeep`.\n- Fix ReDoS vulnerability in `toNumber`.\n\n## [4.17.20] - 2020-10-12\n\n### Fixed\n- Fix `_.set` prototype pollution regression.\n\n## [4.17.19] - 2020-07-08\n\n### Fixed\n- Address CVE-2019-10744.\n\n### Breaking Changes\n- Removed `_.defaults` compatibility with lodash-contrib.\n"
+    }
+  ]
+}
